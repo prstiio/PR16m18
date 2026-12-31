@@ -1,30 +1,41 @@
 # PR16m18
-JayJay Bootcamp Pekerjaan rumah 16 | Module 18
-Tugas khusus Gradle dan add libraries
-  Kriteria:
-1. Tugas Gradle sederhana untuk menerima parameter CLI dan mencetaknya dengan pesan ucapan.
-2. Proyek skrip Gradle harus dibuat di repositori yang berbeda dan dorong ke GitHub.
-  Detail:
-- Proyek Gradle baru  ada atas perintah "gradle init --type java-library" dengan struktur direktori dan file nama "build.gradle" awal.
-- Gradle menjalankan tugas dengan menjalankan perintah berikut: "./gradlew greetingTask -Pname=YourName"
-- File menambahkan pustaka menggunakan fitur manajemen dependensi bawaan Gradle.
-- Melakukan tambahkan kode dependencies  ke file "build.gradle"
-- Proyek telah didorong ke GitHub dengan membuat repositori "PR1618"
-- Dokumentasi pengerjaan https://docs.google.com/spreadsheets/d/1QxEHJ_e1e3lqSnD0GBWfq7_6bhcucOFk/edit?usp=sharing&ouid=102679944825117484129&rtpof=true&sd=true
-- Sebagaian kode tersebut langkah-langkah untuk membuat proyek Java dengan menggunakan Gradle, menambahkan tugas Gradle khusus untuk menyapa pengguna, menambahkan dependensi ke proyek, dan mengunggah proyek ke repositori GitHub. Berikut adalah penjelasan dari setiap langkah:
 
-1. `gradle init --type java-library`
-Ini adalah perintah yang digunakan untuk menginisialisasi proyek Gradle dengan jenis proyek `java-library`. Ini akan membuat struktur proyek dasar yang cocok untuk pengembangan perpustakaan Java.
+[Versi Bahasa Indonesia](README.id.md)
 
-2. Tugas Gradle `greetingTask()`
-Ini adalah definisi dari sebuah task Gradle bernama `greetingTask`. Task ini memiliki aksi `doLast` yang mencetak pesan sapaan kepada pengguna. Pesan sapaan akan mencetak nama yang diterima sebagai properti atau menggunakan nilai default 'Gradle User' jika nama tidak disediakan.
+JayJay Bootcamp, homework 16, module 18: a custom Gradle task and added libraries.
 
-3. `./gradlew greetingTask -Pname=YourName`
-Ini adalah cara untuk menjalankan task Gradle yang baru saja dibuat. Menjalankannya dari terminal dengan menggunakan `./gradlew` (atau `gradlew.bat` di Windows), diikuti dengan nama task (`greetingTask`) dan mungkin properti tambahan (`-Pname=YourName`).
+## Criteria
 
-4. Konfigurasi Dependensi
-Ini adalah bagian dari file `build.gradle` yang menentukan dependensi proyek. Dependensi yang didefinisikan di sini adalah `com.google.guava:guava:29.0-jre` dan `junit:junit:4.13`. Ini berarti proyek akan menggunakan pustaka Guava versi 29.0-jre dan JUnit versi 4.13.
+1. A simple Gradle task takes a CLI parameter and prints it in a greeting.
+2. The Gradle script project is created in a separate repository and pushed to GitHub.
 
-5. Inisialisasi dan Unggah ke GitHub
-Langkah-langkah ini menjelaskan cara menginisialisasi repositori Git lokal, menambahkan semua perubahan ke dalamnya, membuat commit, menambahkan remote repository GitHub, dan mengunggah perubahan ke GitHub.
+## Details
 
+- The new Gradle project comes from the `gradle init --type java-library` command, with its first folder structure and a `build.gradle` file.
+- Gradle runs the task with this command: `./gradlew greetingTask -Pname=YourName`
+- Libraries are added with Gradle's built-in dependency management.
+- Dependency code is added to the `build.gradle` file.
+- The project was pushed to GitHub by creating the repository "PR1618".
+- [Work documentation](https://docs.google.com/spreadsheets/d/1QxEHJ_e1e3lqSnD0GBWfq7_6bhcucOFk/edit?usp=sharing&ouid=102679944825117484129&rtpof=true&sd=true)
+
+## Explanation of each step
+
+1. **`gradle init --type java-library`**
+
+   This command starts a Gradle project of the `java-library` type. It creates a basic project structure for developing a Java library.
+
+2. **The `greetingTask()` Gradle task**
+
+   This defines a Gradle task named `greetingTask`. Its `doLast` action prints a greeting with the name given as a property, or the default value "Gradle User" if no name is given.
+
+3. **`./gradlew greetingTask -Pname=YourName`**
+
+   This runs the new task from a terminal with `./gradlew` (or `gradlew.bat` on Windows), followed by the task name (`greetingTask`) and an optional property (`-Pname=YourName`).
+
+4. **Dependency configuration**
+
+   This part of `build.gradle` lists the project's dependencies: `com.google.guava:guava:29.0-jre` and `junit:junit:4.13`. The project therefore uses Guava 29.0-jre and JUnit 4.13.
+
+5. **Start the repository and push to GitHub**
+
+   These steps start a local Git repository, add all changes, create a commit, add a GitHub remote, and push the changes to GitHub.
